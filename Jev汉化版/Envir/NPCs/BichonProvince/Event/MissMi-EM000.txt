@@ -15,7 +15,7 @@ MOVE 0 355 237
 
 [@start]
 #IF
-CHECKHUM 1 EM002
+CHECKHUM >= 1 EM002
 #SAY
 已经有人在战斗了！
 请稍后再来……
@@ -56,7 +56,7 @@ GOTO @start2
 
 [@start2]
 #IF
-CHECKGOLD 3000
+CHECKGOLD >= 3000
 #ACT
 TAKEGOLD 3000
 MONCLEAR EM002

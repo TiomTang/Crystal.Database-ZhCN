@@ -302,7 +302,7 @@ GOTO @Found
 
 [@Found]
 #ACT
-TAKEITEM 封印英雄
+TAKEITEM 封印英雄 1
 #SAY
 英雄已归于神明。
 
