@@ -8,10 +8,12 @@
 ;;PKPoint Command.
 [@_CUSTOMCOMMAND(PKPOINT)]
 #ACT
-LocalMessage "You current have <$PKPOINT> PK Points." Hint
+LocalMessage "你当前拥有 <$PKPOINT> 点PK值。" Hint
 
 ;;Home Command.
 [@_CUSTOMCOMMAND(HOME)]
+#IF
+ISADMIN
 #ACT
 MOVE 0 328 264
 
@@ -22,7 +24,7 @@ MOVE 0 328 264
 [@_CustomCommand(KillPets)]
 #ACT
 CLEARPETS
-LocalMessage "Your Pets have been killed successfully."
+LocalMessage "您的宠物已被成功杀死。"
 
 
 [@_CUSTOMCOMMAND(GM)]
