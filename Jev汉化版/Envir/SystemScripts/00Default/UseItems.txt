@@ -27,34 +27,34 @@ LocalMessage "Drop Increased by 20% for 1 Day." Hint
 ;;BlueOctagonalBox
 [@_UseItem(7)]
 #ACT
-GIVEITEM EXP30%3 1
-GIVEITEM HealthWine 1
-GIVEITEM DestructionLiquor 1
+GIVEITEM 经验提升30%3小时 1
+GIVEITEM 生命酒 1
+GIVEITEM 毁灭酒 1
 GIVEITEM 物攻火把(耐久型) 1
-GIVEITEM GalePotion 1
-GIVEITEM ResurrectionScroll 1
+GIVEITEM 疾风药水 1
+GIVEITEM 复活卷轴 1
 
 ;;RedOctagonalBox
 [@_UseItem(8)]
 #ACT
-GIVEITEM EXP30%3 1
-GIVEITEM HealthWine 1
-GIVEITEM MagicalLiquor 1
+GIVEITEM 经验提升30%3小时 1
+GIVEITEM 生命酒 1
+GIVEITEM 魔力酒 1
 GIVEITEM 魔攻火把(耐久型) 1
-GIVEITEM ResurrectionScroll 1
+GIVEITEM 复活卷轴 1
 
 ;;GreenOctagonalBox
 [@_UseItem(9)]
 #ACT
-GIVEITEM EXP30%3 1
-GIVEITEM HealthWine 1
-GIVEITEM SoulLiquor 1
+GIVEITEM 经验提升30%3小时 1
+GIVEITEM 生命酒 1
+GIVEITEM 灵魂酒 1
 GIVEITEM 道攻火把(耐久型) 1
-GIVEITEM ResurrectionScroll 1
+GIVEITEM 复活卷轴 1
 
 [@_UseItem(10)]
 #ACT
-GIVEITEM AMULET 3000
+GIVEITEM 护身符 3000
 
 ;;PK Point Medicine
 [@_UseItem(11)]
@@ -73,10 +73,10 @@ GIVEITEM 经验提升20%[1d] 1
 [@_UseItem(13)]
 #ACT
 GIVEITEM 红色鱼竿[6M] 1
-GIVEITEM PremiumReel 1
-GIVEITEM PremiumFloat 1
-GIVEITEM PremiumFinder 1
-GIVEITEM PremiumBait 7200
+GIVEITEM 高级鱼轮 1
+GIVEITEM 高级鱼漂 1
+GIVEITEM 高级探鱼器 1
+GIVEITEM 高级鱼饵 7200
 
 ;;GoldBar/GoldBarBundle/GoldChest
 [@_UseItem(500)]
@@ -86,7 +86,7 @@ CHECKGOLD <= 4293967295
 GIVEGOLD 1000000
 LocalMessage "Gained 1 Million Gold" Hint
 #ELSEACT
-GIVEITEM GoldBar 1
+GIVEITEM 金条 1
 
 [@_UseItem(501)]
 #IF
@@ -95,7 +95,7 @@ CHECKGOLD <= 4289967295
 GIVEGOLD 5000000
 LocalMessage "Gained 5 Million Gold" Hint
 #ELSEACT
-GIVEITEM GoldBarBundle 1
+GIVEITEM 一捆金条 1
 
 [@_UseItem(502)]
 #IF
@@ -104,4 +104,4 @@ CHECKGOLD <= 4284967295
 GIVEGOLD 10000000
 LocalMessage "Gained 10 Million Gold" Hint
 #ELSEACT
-GIVEITEM GoldChest 1
+GIVEITEM 一箱金条 1
