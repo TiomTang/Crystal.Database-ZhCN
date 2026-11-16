@@ -67,7 +67,7 @@ REDUCEPKPOINT 10
 GIVEITEM 力量灵药[1d] 1
 GIVEITEM 防御灵药[1d] 1
 GIVEITEM 人参灵药[1d] 1
-GIVEITEM 经验提升20%[1d] 1
+GIVEITEM 经验提升20%24小时 1
 
 ;;FishingPackage
 [@_UseItem(13)]
