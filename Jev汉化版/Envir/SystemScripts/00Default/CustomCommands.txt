@@ -3,7 +3,7 @@
 #INCLUDE [SystemScripts\00Default\GuardsHelp.txt] @Main
 
 ;;Mysterious Stone: the stone grants +30% experience by itself while it is
-;;carried (CarryEffect on 神秘石[3天]), so no command is needed.
+;;carried (CarryEffect on 神秘石[3d]), so no command is needed.
 
 ;;PKPoint Command.
 [@_CUSTOMCOMMAND(PKPOINT)]

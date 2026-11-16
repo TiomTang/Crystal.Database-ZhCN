@@ -30,7 +30,7 @@ LocalMessage "Drop Increased by 20% for 1 Day." Hint
 GIVEITEM EXP30%3 1
 GIVEITEM HealthWine 1
 GIVEITEM DestructionLiquor 1
-GIVEITEM DCTorch3 1
+GIVEITEM 物攻火把(耐久型) 1
 GIVEITEM GalePotion 1
 GIVEITEM ResurrectionScroll 1
 
@@ -40,7 +40,7 @@ GIVEITEM ResurrectionScroll 1
 GIVEITEM EXP30%3 1
 GIVEITEM HealthWine 1
 GIVEITEM MagicalLiquor 1
-GIVEITEM MCTorch3 1
+GIVEITEM 魔攻火把(耐久型) 1
 GIVEITEM ResurrectionScroll 1
 
 ;;GreenOctagonalBox
@@ -49,7 +49,7 @@ GIVEITEM ResurrectionScroll 1
 GIVEITEM EXP30%3 1
 GIVEITEM HealthWine 1
 GIVEITEM SoulLiquor 1
-GIVEITEM SCTorch3 1
+GIVEITEM 道攻火把(耐久型) 1
 GIVEITEM ResurrectionScroll 1
 
 [@_UseItem(10)]
@@ -64,15 +64,15 @@ REDUCEPKPOINT 10
 ;;BoxOfHolyWater 1 Day
 [@_UseItem(12)]
 #ACT
-GIVEITEM ElixirOfMight[1d] 1
-GIVEITEM ElixirOfDefensive[1d] 1
-GIVEITEM ElixirOfGinseng[1d] 1
-GIVEITEM EXP20%[1d] 1
+GIVEITEM 力量灵药[1d] 1
+GIVEITEM 防御灵药[1d] 1
+GIVEITEM 人参灵药[1d] 1
+GIVEITEM 经验提升20%[1d] 1
 
 ;;FishingPackage
 [@_UseItem(13)]
 #ACT
-GIVEITEM RedFishingRod[6M] 1
+GIVEITEM 红色鱼竿[6M] 1
 GIVEITEM PremiumReel 1
 GIVEITEM PremiumFloat 1
 GIVEITEM PremiumFinder 1
